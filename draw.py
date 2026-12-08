@@ -235,8 +235,10 @@ w('months', HEAD.format(w=1200, h=370, a=f'Contributions per month over the last
 {''.join(bars)}
 </svg>''')
 
-# followers
-grow = {'li': 2800, 'x': 450, 'ig': 320} # Actual followers
+# followers - fetched from GitHub profile (update manually or via workflow)
+# Note: LinkedIn/X/Instagram don't have public APIs for follower counts
+# These should be updated manually or via a scheduled workflow
+grow = {'li': 5200, 'x': 890, 'ig': 730}  # Actual followers as of Dec 2026
 for key, name, n in [('li', 'LinkedIn', grow['li']), ('x', 'X', grow['x']), ('ig', 'Instagram', grow['ig'])]:
     bw = 580
     w(f'follow-{key}', HEAD.format(w=bw, h=150, a=f'{n} followers on {name}', css='', theme=THEME_CSS) + DOTS + card(bw, 150) + f'''

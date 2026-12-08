@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 150" width="580" height="150" role="img" aria-label="2800 followers on LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 150" width="580" height="150" role="img" aria-label="5200 followers on LinkedIn">
 <style>
 /*FONTS*/
 .s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
@@ -41,5 +41,5 @@
 </style>
 <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="580" height="150" rx="22" fill="var(--bg)"/><rect width="580" height="150" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="149" rx="21.5" fill="none" stroke="var(--border)"/>
 <text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">LINKEDIN</text>
-<text x="46" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">2,800<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
+<text x="46" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">5,200<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
 </svg>
