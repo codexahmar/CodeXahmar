@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="120 followers on X  @codexahmar, goal 1,000 by the end of 2027. Follow.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 150" width="580" height="150" role="img" aria-label="450 followers on X">
 <style>
 /*FONTS*/
 .s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
 .up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
 @keyframes up{from{opacity:0;transform:translateY(12px)}}
-.bar{transform-box:fill-box;transform-origin:left;animation:gr 1.2s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes gr{from{transform:scaleX(0)}}
+
 
 :root {
   --bg:#0a0a0a; --bg-elev:#0e0e11; --bg-card:#17171c;
@@ -32,16 +32,14 @@
     --tile-hot-bg:#fafafa; --tile-hot-border:#e85d2a; --tile-hot-num:#e85d2a;
     --tile-bg:#fafafa; --tile-border:#ddd; --tile-num:#1a1a2e;
     --bar-empty:#eee; --bar-fill:#e85d2a; --follow-btn:#e85d2a; --follow-btn-txt:#fff;
-    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffd0b0; --heat-3:#ffc090; --heat-4:#ffd700;
+    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffc8a0; --heat-3:#ffad60; --heat-4:#e85d2a;
+    --heat-0-txt:#8a8a9a; --heat-1-txt:#1a1a2e; --heat-2-txt:#1a1a2e; --heat-3-txt:#1a1a2e; --heat-4-txt:#ffffff;
   }
 }
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="580" height="230" rx="22" fill="var(--bg)"/><rect width="580" height="230" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="229" rx="21.5" fill="none" stroke="var(--border)"/>
-<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">X  @CODEXAHMAR</text>
-<text x="46" y="128" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">120<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
-<rect x="48" y="152" width="484" height="10" rx="5" fill="var(--bar-empty)"/><rect x="48" y="152" width="58.1" height="10" rx="5" fill="var(--bar-fill)" class="bar"/>
-<text x="48" y="194" class="m" font-size="14" fill="var(--fg-dim)">12% of 1,000 by the end of 2027</text>
-<g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="var(--follow-btn)"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="var(--follow-btn-txt)" text-anchor="middle">follow →</text></g>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="580" height="150" rx="22" fill="var(--bg)"/><rect width="580" height="150" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="149" rx="21.5" fill="none" stroke="var(--border)"/>
+<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">X</text>
+<text x="46" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">450<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
 </svg>

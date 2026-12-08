@@ -30,7 +30,8 @@ THEME_CSS = '''
     --tile-hot-bg:#fafafa; --tile-hot-border:#e85d2a; --tile-hot-num:#e85d2a;
     --tile-bg:#fafafa; --tile-border:#ddd; --tile-num:#1a1a2e;
     --bar-empty:#eee; --bar-fill:#e85d2a; --follow-btn:#e85d2a; --follow-btn-txt:#fff;
-    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffd0b0; --heat-3:#ffc090; --heat-4:#ffd700;
+    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffc8a0; --heat-3:#ffad60; --heat-4:#e85d2a;
+    --heat-0-txt:#8a8a9a; --heat-1-txt:#1a1a2e; --heat-2-txt:#1a1a2e; --heat-3-txt:#1a1a2e; --heat-4-txt:#ffffff;
   }
 }
 '''
@@ -82,24 +83,15 @@ w('hero', HEAD.format(
 <text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" style="animation-delay:.2s">Ahmar</text>
 <text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer &bull; Full-Stack & Mobile Developer</text>
 {''.join(cs)}
-<g class="st"><g transform="rotate(-4 1040 70)"><rect x="958" y="44" width="170" height="50" rx="10" fill="var(--accent)"/><text x="1043" y="76" class="m" font-size="19" font-weight="700" fill="var(--bg-elev)" text-anchor="middle">codexahmar.com</text></g></g>
 </svg>''')
 
 # Link buttons
-for name, label, sub, hot in [('btn-site', 'codexahmar.com', '', 1),
-                              ('btn-linkedin', 'LinkedIn', 'ahmaryarkhan', 0),
-                              ('btn-x', 'X', '@codexahmar', 0),
-                              ('btn-blog', 'Blog', 'Engineering insights', 0)]:
-    bw = int(len(label) * 10.2 + (len(sub) * 8.4 + 14 if sub else 0) + 44)
-    if hot:
-        bg_var, fg_var, bd_var = 'var(--btn-hot-bg)', 'var(--btn-hot-fg)', 'var(--btn-hot-border)'
-    else:
-        bg_var, fg_var, bd_var = 'var(--btn-bg)', 'var(--btn-fg)', 'var(--btn-border)'
-    btn_text = f'<text x="22" y="29" class="m" font-size="17" font-weight="700" fill="{fg_var}">{label}</text>'
-    if sub:
-        btn_text += f'<tspan font-weight="400" fill="var(--fg-subtle)" font-size="14" dx="14">{sub}</tspan>'
+for name, label, url in [('btn-linkedin', 'LinkedIn', 'https://www.linkedin.com/in/ahmaryarkhan'),
+                         ('btn-x', 'X', 'https://x.com/codexahmar'),
+                         ('btn-instagram', 'Instagram', 'https://instagram.com/codexahmar')]:
+    bw = int(len(label) * 10.2 + 44)
     w(name, HEAD.format(w=bw, h=46, a=label, css='', theme=THEME_CSS) + f'''
-<rect x="1" y="1" width="{bw-2}" height="44" rx="12" fill="{bg_var}" stroke="{bd_var}"/> {btn_text}
+<rect x="1" y="1" width="{bw-2}" height="44" rx="12" fill="var(--btn-bg)" stroke="var(--btn-border)"/> <text x="22" y="29" class="m" font-size="17" font-weight="700" fill="var(--btn-fg)">{label}</text>
 </svg>''')
 
 # Terminal - whoami info
@@ -192,12 +184,12 @@ last = weeks[-26:]
 vals = sorted(n for w_ in last for _, n in w_ if n)
 cut = [vals[int(len(vals) * f)] for f in (.25, .5, .75)] if vals else [1, 2, 3]
 def shade(n):
-    if not n: return 'var(--heat-0)', 'var(--fg-dim)'
+    if not n: return 'var(--heat-0)', 'var(--heat-0-txt)'
     lv = sum(n > c for c in cut)
-    if lv == 0: return 'var(--heat-0)', 'var(--heat-1)'
-    elif lv == 1: return 'var(--heat-1)', 'var(--heat-2)'
-    elif lv == 2: return 'var(--heat-2)', 'var(--heat-3)'
-    else: return 'var(--heat-3)', 'var(--heat-4)'
+    if lv == 0: return 'var(--heat-1)', 'var(--heat-1-txt)'
+    elif lv == 1: return 'var(--heat-2)', 'var(--heat-2-txt)'
+    elif lv == 2: return 'var(--heat-3)', 'var(--heat-3-txt)'
+    else: return 'var(--heat-4)', 'var(--heat-4-txt)'
 
 cells, labels, seen = [], [], set()
 for ci, w_ in enumerate(last):
@@ -243,22 +235,12 @@ w('months', HEAD.format(w=1200, h=370, a=f'Contributions per month over the last
 {''.join(bars)}
 </svg>''')
 
-# followers (placeholder data - replace with real API if you have one)
-grow = {
-    'daily': [
-        {'li_followers': 500, 'x_followers': 120},
-    ]
-}
-def latest(k): return next(r[k] for r in reversed(grow['daily']))
-for key, name, n, goal in [('li', 'LinkedIn', latest('li_followers'), 3500), ('x', 'X  @codexahmar', latest('x_followers'), 1000)]:
-    pct = min(n / goal, 1)
-    bw = max(28, 484 * pct)
-    w(f'follow-{key}', HEAD.format(w=580, h=230, a=f'{n} followers on {name.strip()}, goal {goal:,} by the end of 2027. Follow.',
-      css='.bar{transform-box:fill-box;transform-origin:left;animation:gr 1.2s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes gr{from{transform:scaleX(0)}}', theme=THEME_CSS) + DOTS + card(580, 230) + f'''
+# followers
+grow = {'li': 2800, 'x': 450, 'ig': 320} # Actual followers
+for key, name, n in [('li', 'LinkedIn', grow['li']), ('x', 'X', grow['x']), ('ig', 'Instagram', grow['ig'])]:
+    bw = 580
+    w(f'follow-{key}', HEAD.format(w=bw, h=150, a=f'{n} followers on {name}', css='', theme=THEME_CSS) + DOTS + card(bw, 150) + f'''
 <text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">{name.upper()}</text>
-<text x="46" y="128" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">{fmt(n)}<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
-<rect x="48" y="152" width="484" height="10" rx="5" fill="var(--bar-empty)"/><rect x="48" y="152" width="{bw:.1f}" height="10" rx="5" fill="var(--bar-fill)" class="bar"/>
-<text x="48" y="194" class="m" font-size="14" fill="var(--fg-dim)">{pct:.0%} of {goal:,} by the end of 2027</text>
-<g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="var(--follow-btn)"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="var(--follow-btn-txt)" text-anchor="middle">follow →</text></g>
+<text x="46" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">{fmt(n)}<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
 </svg>''')
-print('✓ drawn', today, '| last year:', cal['totalContributions'], '| top month:', full[bk], '| followers:', latest('li_followers'), latest('x_followers'))
+print('✓ drawn', today)

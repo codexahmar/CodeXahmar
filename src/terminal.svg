@@ -32,7 +32,8 @@
     --tile-hot-bg:#fafafa; --tile-hot-border:#e85d2a; --tile-hot-num:#e85d2a;
     --tile-bg:#fafafa; --tile-border:#ddd; --tile-num:#1a1a2e;
     --bar-empty:#eee; --bar-fill:#e85d2a; --follow-btn:#e85d2a; --follow-btn-txt:#fff;
-    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffd0b0; --heat-3:#ffc090; --heat-4:#ffd700;
+    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffc8a0; --heat-3:#ffad60; --heat-4:#e85d2a;
+    --heat-0-txt:#8a8a9a; --heat-1-txt:#1a1a2e; --heat-2-txt:#1a1a2e; --heat-3-txt:#1a1a2e; --heat-4-txt:#ffffff;
   }
 }
 

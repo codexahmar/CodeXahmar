@@ -32,7 +32,8 @@
     --tile-hot-bg:#fafafa; --tile-hot-border:#e85d2a; --tile-hot-num:#e85d2a;
     --tile-bg:#fafafa; --tile-border:#ddd; --tile-num:#1a1a2e;
     --bar-empty:#eee; --bar-fill:#e85d2a; --follow-btn:#e85d2a; --follow-btn-txt:#fff;
-    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffd0b0; --heat-3:#ffc090; --heat-4:#ffd700;
+    --heat-0:#f0f0f0; --heat-1:#ffe0d0; --heat-2:#ffc8a0; --heat-3:#ffad60; --heat-4:#e85d2a;
+    --heat-0-txt:#8a8a9a; --heat-1-txt:#1a1a2e; --heat-2-txt:#1a1a2e; --heat-3-txt:#1a1a2e; --heat-4-txt:#ffffff;
   }
 }
 
@@ -49,5 +50,4 @@
 <text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" style="animation-delay:.2s">Ahmar</text>
 <text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer &bull; Full-Stack & Mobile Developer</text>
 <g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="114" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--accent)"/><text x="223" y="237" class="m" font-size="14" fill="var(--fg)">MERN Stack</text></g><g class="up" style="animation-delay:0.53s"><rect x="334.0" y="214" width="173" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="349.0" y="237" class="m" font-size="14" fill="var(--fg)">Flutter Developer</text></g><g class="up" style="animation-delay:0.61s"><rect x="518.8" y="214" width="190" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="533.8" y="237" class="m" font-size="14" fill="var(--fg)">Full-Stack Engineer</text></g>
-<g class="st"><g transform="rotate(-4 1040 70)"><rect x="958" y="44" width="170" height="50" rx="10" fill="var(--accent)"/><text x="1043" y="76" class="m" font-size="19" font-weight="700" fill="var(--bg-elev)" text-anchor="middle">codexahmar.com</text></g></g>
 </svg>
