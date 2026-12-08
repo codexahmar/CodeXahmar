@@ -13,8 +13,6 @@
   <a href="https://www.linkedin.com/in/ahmaryarkhan"><img src="img/follow-li.svg" width="49%" alt="LinkedIn followers, follow"></a>
   <a href="https://x.com/codexahmar"><img src="img/follow-x.svg" width="49%" alt="X followers, follow"></a>
 </p>
-<p align="center"><a href="https://codexahmar.com/blog"><b>Get the next post by email →</b></a></p>
-
 <img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
 <img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
 <img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
