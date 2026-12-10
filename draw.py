@@ -69,8 +69,8 @@ for i, (t, hot) in enumerate(chips):
 
 w('hero', HEAD.format(
     w=1200, h=300,
-    a="Hi, I'm Ahmar Yar Khan, Software Engineer & Full-Stack Developer",
-    css='.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}',
+    a="Hi, I'm Ahmar Yar Khan, Software Engineer &amp; Full-Stack Developer",
+    css='.up{animation:up .85s cubic-bezier(.16,1,.3,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}}.st{transform-box:fill-box;transform-origin:center;animation:st .7s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}',
     theme=THEME_CSS
 ) + DOTS + card(1200, 300) + f'''
 <g class="up" transform="translate(40,52) scale(.72)">
@@ -79,27 +79,18 @@ w('hero', HEAD.format(
 <g clip-path="url(#crin)"><rect x="62" y="50" width="34" height="150" fill="var(--accent)"/><path d="M104 50 H138 V94 L126 105 L138 116 V200 H104 Z" fill="var(--accent)"/><rect x="62" y="34" width="34" height="8" fill="var(--accent)"/><rect x="104" y="34" width="34" height="8" fill="var(--bg-elev)"/></g>
 </g>
 <text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I'm</text>
-<rect x="410" y="60" width="152" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.2s"/>
-<text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" style="animation-delay:.2s">Ahmar</text>
-<text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer &bull; Full-Stack & Mobile Developer</text>
+<rect x="410" y="60" width="240" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.18s"/>
+<text x="530" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" text-anchor="middle" style="animation-delay:.18s">Ahmar</text>
+<text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer • Full-Stack &amp; Mobile Developer</text>
 {''.join(cs)}
 </svg>''')
 
-# Link buttons
-for name, label, url in [('btn-linkedin', 'LinkedIn', 'https://www.linkedin.com/in/ahmaryarkhan'),
-                         ('btn-x', 'X', 'https://x.com/codexahmar'),
-                         ('btn-instagram', 'Instagram', 'https://instagram.com/codexahmar')]:
-    bw = int(len(label) * 10.2 + 44)
-    w(name, HEAD.format(w=bw, h=46, a=label, css='', theme=THEME_CSS) + f'''
-<rect x="1" y="1" width="{bw-2}" height="44" rx="12" fill="var(--btn-bg)" stroke="var(--btn-border)"/> <text x="22" y="29" class="m" font-size="17" font-weight="700" fill="var(--btn-fg)">{label}</text>
-</svg>''')
-
 # Terminal - whoami info
-lines = [('$', 'whoami', 'p'), ('', 'ahmar  ·  software engineer  ·  full-stack & mobile', 'b'),
+lines = [('$', 'whoami', 'p'), ('', 'Ahmar  ·  Software Engineer  ·  Full-Stack &amp; Mobile', 'b'),
          ('', '3+ years of experience building scalable apps', 'o'),
          ('$', 'cat skills.txt', 'p'), ('→', 'React, Flutter, Node.js, Firebase, Mobile apps', 'n'),
          ('→', 'Building reliable software across web and mobile', 'n'),
-         ('→', 'Open to collaboration & new opportunities', 'n')]
+         ('→', 'Open to collaboration &amp; new opportunities', 'n')]
 y, out = 112, []
 for i, (p, t, k) in enumerate(lines):
     if k == 'p' and i: y += 12
@@ -113,10 +104,10 @@ for i, (p, t, k) in enumerate(lines):
 H = y + 52
 symbol_rect = f'<g class="ty" style="animation-delay:{.4 + len(lines)*.35:.2f}s"><text x="64" y="{y + 12}" class="m" font-size="18" font-weight="700" fill="var(--accent)">$</text><rect x="90" y="{y - 3}" width="11" height="20" fill="var(--accent)" class="bl"/></g>'
 w('terminal', HEAD.format(w=1200, h=H + 20, a='whoami: Ahmar, software engineer and full-stack developer with 3+ years experience. Now: building mobile apps, working on Flutter projects, contributing to open source.',
-  css='.ty{animation:ty .5s steps(18) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}', theme=THEME_CSS) + DOTS + card(1200, H + 20) + f'''
+  css='.ty{animation:ty .75s cubic-bezier(.16,1,.3,1) both}@keyframes ty{from{opacity:0;clip-path:inset(0 100% 0 0);transform:translateY(4px)}to{opacity:1;clip-path:inset(0 0 0 0);transform:translateY(0)}}.bl{animation:bl 1.2s ease-in-out infinite}@keyframes bl{0%,100%{opacity:1}50%{opacity:0}}', theme=THEME_CSS) + DOTS + card(1200, H + 20) + f'''
 <rect x="24" y="24" width="1152" height="{H - 28}" rx="14" fill="var(--term-bg)" stroke="var(--term-border)"/>
 <circle cx="50" cy="52" r="6" fill="var(--accent)"/><circle cx="70" cy="52" r="6" fill="var(--border-subtle)"/><circle cx="90" cy="52" r="6" fill="var(--accent)"/>
-<text x="600" y="57" class="m" font-size="14" fill="var(--fg-dim)" text-anchor="middle">ahmar@codex: ~</text>
+<text x="600" y="57" class="m" font-size="14" fill="var(--fg-dim)" text-anchor="middle">Ahmar@codex: ~</text>
 <line x1="24" y1="76" x2="1176" y2="76" stroke="var(--term-line)"/>
 {''.join(out)}
 {symbol_rect}
@@ -240,9 +231,9 @@ w('months', HEAD.format(w=1200, h=370, a=f'Contributions per month over the last
 # These should be updated manually or via a scheduled workflow
 grow = {'li': 5200, 'x': 890, 'ig': 730}  # Actual followers as of Dec 2026
 for key, name, n in [('li', 'LinkedIn', grow['li']), ('x', 'X', grow['x']), ('ig', 'Instagram', grow['ig'])]:
-    bw = 580
+    bw = 384
     w(f'follow-{key}', HEAD.format(w=bw, h=150, a=f'{n} followers on {name}', css='', theme=THEME_CSS) + DOTS + card(bw, 150) + f'''
-<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">{name.upper()}</text>
-<text x="46" y="118" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">{fmt(n)}<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="14">followers</tspan></text>
+<text x="36" y="56" class="m up" font-size="14" font-weight="600" fill="var(--fg-subtle)" letter-spacing=".5">{name.upper()}</text>
+<text x="34" y="116" class="s up" font-size="56" font-weight="800" letter-spacing="-2" fill="var(--fg)" style="animation-delay:.1s">{fmt(n)}<tspan class="m" font-size="16" font-weight="400" letter-spacing="0" fill="var(--fg-subtle)" dx="12">followers</tspan></text>
 </svg>''')
 print('✓ drawn', today)
