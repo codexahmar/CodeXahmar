@@ -40,14 +40,9 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="1200" height="300" rx="22" fill="var(--bg)"/><rect width="1200" height="300" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="299" rx="21.5" fill="none" stroke="var(--border)"/>
-<g class="up" transform="translate(40,52) scale(.72)">
-<path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="var(--accent)" stroke-width="9"/>
-<clipPath id="crin"><path d="M62 34 H138 V120 C138 142 121 156 100 165 C79 156 62 142 62 120 Z"/></clipPath>
-<g clip-path="url(#crin)"><rect x="62" y="50" width="34" height="150" fill="var(--accent)"/><path d="M104 50 H138 V94 L126 105 L138 116 V200 H104 Z" fill="var(--accent)"/><rect x="62" y="34" width="34" height="8" fill="var(--accent)"/><rect x="104" y="34" width="34" height="8" fill="var(--bg-elev)"/></g>
-</g>
-<text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I'm</text>
-<rect x="410" y="60" width="240" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.18s"/>
-<text x="530" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" text-anchor="middle" style="animation-delay:.18s">Ahmar</text>
-<text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer • Full-Stack &amp; Mobile Developer</text>
-<g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="114" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--accent)"/><text x="223" y="237" class="m" font-size="14" fill="var(--fg)">MERN Stack</text></g><g class="up" style="animation-delay:0.53s"><rect x="334.0" y="214" width="173" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="349.0" y="237" class="m" font-size="14" fill="var(--fg)">Flutter Developer</text></g><g class="up" style="animation-delay:0.61s"><rect x="518.8" y="214" width="190" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="533.8" y="237" class="m" font-size="14" fill="var(--fg)">Full-Stack Engineer</text></g>
+<text x="56" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I'm</text>
+<rect x="260" y="60" width="240" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.18s"/>
+<text x="380" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" text-anchor="middle" style="animation-delay:.18s">Ahmar</text>
+<text x="58" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer • Full-Stack &amp; Mobile Developer</text>
+<g class="up" style="animation-delay:0.45s"><rect x="58" y="214" width="114" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--accent)"/><text x="73" y="237" class="m" font-size="14" fill="var(--fg)">MERN Stack</text></g><g class="up" style="animation-delay:0.53s"><rect x="184.0" y="214" width="173" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="199.0" y="237" class="m" font-size="14" fill="var(--fg)">Flutter Developer</text></g><g class="up" style="animation-delay:0.61s"><rect x="368.8" y="214" width="190" height="36" rx="18" fill="var(--bg-elev)" stroke="var(--border-subtle)"/><text x="383.8" y="237" class="m" font-size="14" fill="var(--fg)">Full-Stack Engineer</text></g>
 </svg>

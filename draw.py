@@ -60,7 +60,7 @@ def w(name, s):
 
 # Hero section - Ahmar Yar Khan with orange theme
 chips = [('MERN Stack', 1), ('Flutter Developer', 0), ('Full-Stack Engineer', 0)]
-x, cs = 208, []
+x, cs = 58, []
 for i, (t, hot) in enumerate(chips):
     cw = len(t) * 8.4 + 30
     stroke_var = 'var(--accent)' if hot else 'var(--border-subtle)'
@@ -73,15 +73,10 @@ w('hero', HEAD.format(
     css='.up{animation:up .85s cubic-bezier(.16,1,.3,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}}.st{transform-box:fill-box;transform-origin:center;animation:st .7s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}',
     theme=THEME_CSS
 ) + DOTS + card(1200, 300) + f'''
-<g class="up" transform="translate(40,52) scale(.72)">
-<path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="var(--accent)" stroke-width="9"/>
-<clipPath id="crin"><path d="M62 34 H138 V120 C138 142 121 156 100 165 C79 156 62 142 62 120 Z"/></clipPath>
-<g clip-path="url(#crin)"><rect x="62" y="50" width="34" height="150" fill="var(--accent)"/><path d="M104 50 H138 V94 L126 105 L138 116 V200 H104 Z" fill="var(--accent)"/><rect x="62" y="34" width="34" height="8" fill="var(--accent)"/><rect x="104" y="34" width="34" height="8" fill="var(--bg-elev)"/></g>
-</g>
-<text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I'm</text>
-<rect x="410" y="60" width="240" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.18s"/>
-<text x="530" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" text-anchor="middle" style="animation-delay:.18s">Ahmar</text>
-<text x="208" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer • Full-Stack &amp; Mobile Developer</text>
+<text x="56" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I'm</text>
+<rect x="260" y="60" width="240" height="76" rx="12" fill="var(--accent)" class="up" style="animation-delay:.18s"/>
+<text x="380" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--bg)" text-anchor="middle" style="animation-delay:.18s">Ahmar</text>
+<text x="58" y="176" class="s up" font-size="23" fill="var(--fg-muted)" style="animation-delay:.3s">Software Engineer • Full-Stack &amp; Mobile Developer</text>
 {''.join(cs)}
 </svg>''')
 
