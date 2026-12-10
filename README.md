@@ -1,12 +1,9 @@
-# Hi, I'm Ahmar Yar Khan
-
-Software Engineer • Full-Stack & Mobile Developer  
-I build reliable, scalable software applications across web, mobile, and cloud ecosystems.
+<img src="img/hero.svg" width="100%" alt="Hi, I'm Ahmar Yar Khan - Software Engineer & Full-Stack Developer">
 
 <img src="img/stats.svg" width="100%" alt="My GitHub numbers">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmaryarkhan"><img src="img/follow-li.svg" width="32%" alt="LinkedIn followers"></a><a href="https://x.com/codexahmar"><img src="img/follow-x.svg" width="32%" alt="X followers"></a><a href="https://instagram.com/codexahmar"><img src="img/follow-ig.svg" width="32%" alt="Instagram followers"></a>
+  <a href="https://www.linkedin.com/in/ahmaryarkhan"><img src="img/follow-li.svg" width="31.5%" alt="LinkedIn followers"></a>&nbsp;&nbsp;<a href="https://x.com/codexahmar"><img src="img/follow-x.svg" width="31.5%" alt="X followers"></a>&nbsp;&nbsp;<a href="https://instagram.com/codexahmar"><img src="img/follow-ig.svg" width="31.5%" alt="Instagram followers"></a>
 </p>
 
 <img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
