@@ -3,9 +3,9 @@
 /*FONTS*/
 .s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
-.up{animation:up .85s cubic-bezier(.16,1,.3,1) both}
-@keyframes up{from{opacity:0;transform:translateY(10px)}}
-.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.up{animation:up .85s cubic-bezier(.16,1,.3,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}}.st{transform-box:fill-box;transform-origin:center;animation:st .7s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}
 
 :root {
   --bg:#0a0a0a; --bg-elev:#0e0e11; --bg-card:#17171c;
